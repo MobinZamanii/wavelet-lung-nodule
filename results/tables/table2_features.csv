@@ -1,0 +1,6 @@
+group,n_features,names
+Wavelet energy/entropy,28,"wav_haar_LL2_energy, wav_haar_LL2_entropy, wav_haar_LH2_energy, wav_haar_LH2_entropy, wav_haar_HL2_energy, wav_haar_HL2_entropy, wav_haar_HH2_energy, wav_haar_HH2_entropy, wav_haar_LH1_energy, wav_haar_LH1_entropy, wav_haar_HL1_energy, wav_haar_HL1_entropy, wav_haar_HH1_energy, wav_haar_HH1_entropy, wav_db2_LL2_energy, wav_db2_LL2_entropy, wav_db2_LH2_energy, wav_db2_LH2_entropy, wav_db2_HL2_energy, wav_db2_HL2_entropy, wav_db2_HH2_energy, wav_db2_HH2_entropy, wav_db2_LH1_energy, wav_db2_LH1_entropy, wav_db2_HL1_energy, wav_db2_HL1_entropy, wav_db2_HH1_energy, wav_db2_HH1_entropy"
+FFT spectral,10,"fft_band1_ratio, fft_band2_ratio, fft_band3_ratio, fft_band4_ratio, fft_band5_ratio, fft_band6_ratio, fft_centroid, fft_spread, fft_entropy, fft_log_total"
+GLCM texture,6,"glcm_contrast_d1, glcm_contrast_d2, glcm_energy_d1, glcm_energy_d2, glcm_homogeneity_d1, glcm_homogeneity_d2"
+Center-focused shape descriptors (proposed),6,"shape_anisotropy_16, shape_orient_entropy_16, shape_anisotropy_32, shape_orient_entropy_32, shape_center_energy_ratio2, shape_center_energy_ratio1"
+Intensity statistics (baseline),8,"int_center_mean, int_center_std, int_mean, int_std, int_p10, int_p90, int_skew, int_kurtosis"

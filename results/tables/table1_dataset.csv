@@ -1,0 +1,14 @@
+item,value
+slices,6216.0
+scans,888.0
+nodule_components_in_masks,226.0
+usable_nodule_ROIs,218.0
+scans_with_nodule_ROIs,182.0
+median_nodule_area_px,69.0
+nodule_masks_mostly_on_air,20.0
+mean_lung_fraction_pos,0.791
+median_center_hu_pos,-47.7
+mean_lung_fraction_hard,0.803
+median_center_hu_hard,-12.0
+mean_lung_fraction_easy,0.791
+median_center_hu_easy,-837.2

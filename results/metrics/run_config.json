@@ -1,0 +1,27 @@
+{
+  "CONTEXT_TOL": 0.15,
+  "DENSE_HU": -400,
+  "FFT_BANDS": 6,
+  "GLCM_DISTANCES": [
+    1,
+    2
+  ],
+  "GLCM_LEVELS": 32,
+  "HU_MAX": 400,
+  "HU_MIN": -1000,
+  "LEVELS": 2,
+  "MIN_LUNG_PIXELS": 2000,
+  "MIN_NODULE_PIXELS": 9,
+  "N_BOOT": 2000,
+  "N_FOLDS": 5,
+  "ROI_SIZE": 64,
+  "SEED": 42,
+  "SUSPICIOUS_MASK_HU": -700,
+  "WAVELETS": [
+    "haar",
+    "db2"
+  ],
+  "python": "3.13.15",
+  "numpy": "2.3.3",
+  "sklearn": "1.9.0"
+}
